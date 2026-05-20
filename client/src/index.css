@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #1a1d2e; }
+  ::-webkit-scrollbar-thumb { background: #2d3148; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-lg
+           transition-all duration-150 active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply px-6 py-2.5 bg-game-surface hover:bg-game-border text-slate-200 font-bold rounded-lg
+           border border-game-border transition-all duration-150 active:scale-95;
+  }
+  .btn-danger {
+    @apply px-6 py-2.5 bg-red-700 hover:bg-red-600 text-white font-bold rounded-lg
+           transition-all duration-150 active:scale-95;
+  }
+  .btn-success {
+    @apply px-6 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-lg
+           transition-all duration-150 active:scale-95;
+  }
+  .card {
+    @apply bg-game-surface border border-game-border rounded-xl p-4;
+  }
+  .input-field {
+    @apply w-full bg-game-bg border border-game-border rounded-lg px-4 py-2.5 text-slate-100
+           placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-1
+           focus:ring-indigo-500 transition-colors;
+  }
+  .team-badge-product {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 bg-orange-900/40 text-orange-400
+           border border-orange-700/50 rounded text-xs font-bold;
+  }
+  .team-badge-data_science {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 bg-purple-900/40 text-purple-400
+           border border-purple-700/50 rounded text-xs font-bold;
+  }
+  .team-badge-engineering {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 bg-emerald-900/40 text-emerald-400
+           border border-emerald-700/50 rounded text-xs font-bold;
+  }
+}
